@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=LogSentry&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Project%20Overview%20%7C%20Prakash%20Chakali&descAlignY=67&descSize=14" width="100%" alt="LogSentry banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/LogSentry?style=flat-square)](https://github.com/Chakaliprakash/LogSentry/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/LogSentry?style=flat-square)](https://github.com/Chakaliprakash/LogSentry/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/LogSentry?style=flat-square)](https://github.com/Chakaliprakash/LogSentry/commits)
+
 # LogSentry
 
 <p><em>A Core Java multithreaded log analyzer for parallel search, filtering, and structured log summaries.</em></p>

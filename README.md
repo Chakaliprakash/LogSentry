@@ -1,19 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=195&color=0:111827,50:334155,100:94a3b8&text=LogSentry&fontColor=ffffff&fontSize=40&fontAlignY=40&desc=Multithreaded%20Log%20Analyzer%20%7C%20Core%20Java&descAlignY=64&descSize=15" width="100%" alt="LogSentry banner"/>
+# LogSentry
 
-![Core%20Java](https://img.shields.io/badge/Core%20Java-Concurrency-ED8B00?style=for-the-badge)
-![Analysis](https://img.shields.io/badge/Analysis-Parallel%20Log%20Search-334155?style=for-the-badge)
+<p><em>A Core Java multithreaded log analyzer for parallel search, filtering, and structured log summaries.</em></p>
 
-[Repository](https://github.com/Chakaliprakash/LogSentry) · [Issues](https://github.com/Chakaliprakash/LogSentry/issues)
+[Repository](https://github.com/Chakaliprakash/LogSentry) · [Issues](https://github.com/Chakaliprakash/LogSentry/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
 
 </div>
 
 ---
-
-# LogSentry
-
-LogSentry is a command-line log analysis tool written in Core Java. It uses a thread pool to search and summarize log files in parallel.
 
 ## Features
 
@@ -55,3 +52,4 @@ The benchmark arguments are the file path, thread count, and search query. Gener
 ## Author
 
 [Prakash Chakali](https://github.com/Chakaliprakash)
+
